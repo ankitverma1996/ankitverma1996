@@ -37,6 +37,12 @@ The model can propose a mutation or a payment, but a human must approve
 it with a code before it executes — with pending approvals persisted to
 disk so a restart can never silently re-execute an unconfirmed action.
 
+### [data-pipeline-etl](https://github.com/ankitverma1996/data-pipeline-etl)
+An ETL pipeline for messy batch data: strict per-row validation with
+specific rejection reasons, type-safe KPI aggregation, and batched
+writes with per-batch retry and failure isolation — patterns used for
+processing large real-world data batches reliably.
+
 ## 🌐 Elsewhere
 
 - **Portfolio:** [ankitverma.dev](https://ankitverma1996.github.io/ankitverma.dev/)
